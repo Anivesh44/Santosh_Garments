@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: santosh-garments-backend
+    env: node
+    branch: main
+    plan: free
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && npm start
+    autoDeploy: true
+    healthCheckPath: /api/products
